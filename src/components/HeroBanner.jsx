@@ -21,8 +21,8 @@ const HeroBanner = () => {
   return (
     <div className="w-full overflow-hidden relative">
       <div
-        className="flex transition-transform duration-700"
-        style={{ transform: `translateX(-${index * 100}%)` }}
+        className="flex transition-transform duration-700 -translate-x-[var(--slide-offset)]"
+        style={{ '--slide-offset': `${index * 100}%` }}
       >
         {banners.map((b) => (
           <div key={b.id} className="w-full flex-shrink-0">
